@@ -1,0 +1,14 @@
+name: fitbro_visitors_ui
+description: Visitor screens and navigation for FitBro.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
